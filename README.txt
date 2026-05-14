@@ -1,4 +1,5 @@
-** Please note: ** This was our first AI project and AI model, it worked fine but if you find some issues contact me on rayansalman2019@gmail.com 
+** Please note: ** This was our first AI project and AI model in 2024-2025, it worked fine but if you find some issues contact me on rayansalman2019@gmail.com
+
 NLP PROJECT: LEAD QUALIFICATION AGENT
 
 TEAM MEMBERS: Rayan Salman 231200 | Hovig Madjarian 230875
